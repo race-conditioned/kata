@@ -1,0 +1,9 @@
+foo bar baz, qux
+"This is inside quotes"
+
+This is a paragraph.
+It spans multiple lines.
+Use operator + motion combos here.
+
+Another line (with some text inside).
+

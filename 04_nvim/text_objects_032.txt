@@ -1,0 +1,11 @@
+"This is a quoted string"
+
+function greet(name) {
+    console.log("Hello, " + name)
+}
+
+if (user[0] == "Alice") {
+    alert("Welcome back")
+}
+
+<p>This is a paragraph</p>

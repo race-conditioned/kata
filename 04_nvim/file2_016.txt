@@ -1,0 +1,3 @@
+foo in file two
+baz in file two
+

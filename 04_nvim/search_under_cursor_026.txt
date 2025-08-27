@@ -1,0 +1,7 @@
+error: file not found
+warning: low disk space
+error: permission denied
+error: timeout reached
+some_other_error_occurred
+no_error_here
+warning: deprecated function

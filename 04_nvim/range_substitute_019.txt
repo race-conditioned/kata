@@ -1,0 +1,14 @@
+Section 1
+foo foo foo
+TODO: first task
+foo bar baz
+
+Section 2
+foo is here too
+TODO: second task
+keep this line
+
+Section 3
+final foo appears
+no TODO here
+

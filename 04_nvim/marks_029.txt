@@ -1,0 +1,14 @@
+Section 1
+This is the beginning of the first section.
+It has a few lines of text.
+Practice setting a mark here.
+
+Section 2
+Here’s the second section.
+Another few lines for practice.
+Set a different mark here.
+
+Section 3
+This is the third section.
+Marks let you jump back here quickly.
+

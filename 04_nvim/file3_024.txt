@@ -1,0 +1,4 @@
+last foo example
+TODO: update docs
+error: disk full
+

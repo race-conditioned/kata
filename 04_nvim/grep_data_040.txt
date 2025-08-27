@@ -1,0 +1,9 @@
+TODO: Refactor this function
+Alice fixed the bug in module A
+Bob is working on feature X
+TODO: Add more tests
+Charlie reviewed the code
+ERROR: Null pointer exception in process
+Alice wrote documentation
+WARNING: Deprecated API usage
+

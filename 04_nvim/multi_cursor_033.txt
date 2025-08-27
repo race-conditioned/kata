@@ -1,0 +1,7 @@
+TODO: fix foo in module A
+TODO: fix foo in module B
+TODO: fix foo in module C
+
+foo = 123
+foo = 456
+foo = 789

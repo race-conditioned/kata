@@ -1,0 +1,5 @@
+Name    Score   Age
+Alice   10      23
+Bob     20      30
+Charlie 15      25
+Dana    40      28

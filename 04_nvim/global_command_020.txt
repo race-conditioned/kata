@@ -1,0 +1,8 @@
+TODO: implement feature X
+ok: feature Y is done
+DEBUG: verbose logging
+error: failed to connect
+Alice is assigned to task
+TODO: Alice must fix this
+Bob is working fine
+

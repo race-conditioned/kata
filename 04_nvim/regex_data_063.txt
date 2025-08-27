@@ -1,0 +1,10 @@
+Line 1: Contact john.doe@example.com for details.
+Line 2: Order #12345 will ship tomorrow.
+Line 3:   Multiple    spaces     here.
+Line 4: TODO: Fix bug in function
+Line 5: Name: Smith, Alice
+Line 6: Contact jane_smith@work.org for updates.
+Line 7: Order #67890 is delayed.
+Line 8: Another    messy   spacing  example.
+Line 9: TODO: Write more tests
+Line 10: Name: Johnson, Bob

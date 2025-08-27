@@ -1,0 +1,10 @@
+"This is a quoted string"
+
+(Inside these parentheses)
+
+This is a paragraph.
+It has multiple lines.
+Practice text object motions here.
+
+Another paragraph follows.
+

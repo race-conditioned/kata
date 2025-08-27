@@ -1,0 +1,6 @@
+foo and bar should be swapped
+
+alpha beta gamma
+gamma beta alpha
+
+callFunction(one, two, three)

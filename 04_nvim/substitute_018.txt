@@ -1,0 +1,6 @@
+foo bar foo
+Alice met Bob
+foo is everywhere
+Another foo appears
+Bob and Alice are here
+

@@ -1,0 +1,1 @@
+kill / pkill / xkill

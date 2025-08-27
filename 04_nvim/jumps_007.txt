@@ -1,0 +1,11 @@
+Section 1
+This is the start of the first section.
+Lots of filler text to practice jumps.
+
+Section 2
+Here is another block of content.
+Make some big moves with gg and G.
+
+Section 3
+Final section for practicing jumplist navigation.
+

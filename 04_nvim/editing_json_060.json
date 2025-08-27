@@ -1,0 +1,15 @@
+{
+  "user": {
+    "id": 1,
+    "name": "Alice",
+    "active": true,
+    "roles": ["admin", "dev"]
+  },
+  "settings": { "theme": "dark", "notifications": false, "language": "en" },
+  "projects": [
+    { "id": 101, "name": "KataApp", "status": "in_progress" },
+    { "id": 102, "name": "InfraTools", "status": "done" },
+    { "id": 103, "name": "CLIUtils", "status": "todo" }
+  ],
+  "notes": "This JSON file is intentionally messy, with bad spacing and formatting, so you can practice re-indenting, folding, and navigating it inside Neovim."
+}

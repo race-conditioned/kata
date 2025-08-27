@@ -1,0 +1,7 @@
+TODO: finish writing this function
+All good here
+error: something went wrong
+TODO: add more tests
+warning: deprecated usage
+error: null pointer
+
